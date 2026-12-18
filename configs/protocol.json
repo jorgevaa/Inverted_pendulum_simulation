@@ -1,0 +1,170 @@
+{
+  "version": "sampling_equal_counts_v1",
+  "duration_seconds": 20,
+  "development_conditions": [
+    "nominal",
+    "pulses",
+    "recovery"
+  ],
+  "main_conditions": [
+    "nominal",
+    "pulses",
+    "recovery"
+  ],
+  "appendix_conditions": [],
+  "development_trials": 24,
+  "assessment_trials": 64,
+  "clock_seconds": 0.01,
+  "integration_seconds": 0.001,
+  "normal_rates_hz": [
+    15,
+    20,
+    25,
+    50
+  ],
+  "guard_rate_hz": 100,
+  "silence_guard_seconds": 0.2,
+  "initial_adaptive_rate_hz": 25,
+  "adaptive_readiness_seconds": 0.35,
+  "primary_delays_seconds": {
+    "measurement": 0,
+    "rate_instruction": 0,
+    "actuator": 0
+  },
+  "sampling_test_actuation_hz": 100,
+  "fixed_rates_hz": [
+    5,
+    7.5,
+    10,
+    12.5,
+    15,
+    16.666666666666668,
+    20,
+    25,
+    33.333333333333336,
+    50,
+    100
+  ],
+  "startup_references": "Also compare preloaded calendars that retain25Hz for350ms then use a fixed rate, without an instruction. Development-traffic matching includes these calendars. Prefer an exact rate from the fixed grid when its startup calendar already matches the rounded development packet count. Otherwise use the midpoint of the matching count interval.",
+  "rate_change_phase": "If a newly requested acquisition deadline has already passed, reset the exact phase to the next slot. Never transmit catch-up packets.",
+  "selection": "Minimum equally weighted condition mean J/J_fixed25 under pooled mean transmission budgets and no development failures. Per-condition budget mismatch remains visible.",
+  "feature_normalization": "Pooled 95th percentile after readiness on fixed25 lossless development traces, fixed before policy tuning.",
+  "B_features": [
+    "amplitude_uniform",
+    "amplitude_recent",
+    "stage_cost",
+    "amplitude_cost"
+  ],
+  "C_features": [
+    "query_value",
+    "innovation_activity"
+  ],
+  "decision_timing": {
+    "B": "Feature update and rate decision at 100 Hz, from received information and predictions",
+    "C": "Forecast decision after scheduled acquisitions, including failed attempts; silence guard at 100 Hz"
+  },
+  "channels": {
+    "lossless": {
+      "outage_probability": 0
+    }
+  },
+  "tuning_channel": "lossless",
+  "assessment_channels": [
+    "lossless"
+  ],
+  "disturbance": {
+    "nominal_force_std_N": 0.1,
+    "pulse_count": [
+      1,
+      3
+    ],
+    "pulse_slots_seconds": [
+      [
+        4,
+        9
+      ],
+      [
+        9,
+        14
+      ],
+      [
+        14,
+        19
+      ]
+    ],
+    "pulse_duration_seconds": [
+      0.3,
+      1.5
+    ],
+    "pulse_absolute_force_N": [
+      0.1,
+      0.4
+    ]
+  },
+  "uncertainty": "Paired trial differences with t95 intervals and 10000-resample paired bootstrap intervals for ratio-of-means differences. Exploratory, unadjusted.",
+  "guards": "Same maximum-rate silence guard for all adaptive families. 100 Hz is guard-only. No backbone reports and no current or future channel SNR is available to the policies.",
+  "limits": "One sensor-controller-actuator loop, nonlinear plant, position-angle reports, fixed Kalman/LQR, reliable zero-delay links. Counts and desktop timing are not electrical energy.",
+  "measurement_coordinates": [
+    "cart_position_m",
+    "pendulum_angle_rad"
+  ],
+  "measurement_standard_deviations": [
+    0.002,
+    0.002
+  ],
+  "recovery": {
+    "push_start_seconds": 5.0,
+    "push_end_seconds": 5.5,
+    "absolute_force_N": 0.8,
+    "sign": "random, paired across policies",
+    "position_tolerance_m": 0.02,
+    "angle_tolerance_rad": 0.01,
+    "residence_seconds": 0.5,
+    "evaluation_grid_seconds": 0.01,
+    "followup_seconds": 14.5,
+    "definition": "First complete 0.5 s residence after force removal. No recovery is imputed before end of push. Later departure is allowed.",
+    "censoring": "Nonrecoveries and plant failures are reported. Restricted recovery time assigns 14.5 s when recovery is not observed.",
+    "warmup": "Policies run from t=0 with the common 350 ms initialization. The push is hidden until it acts on the plant. No policy reset at the push."
+  },
+  "search": {
+    "coarse_per_sampling_feature": 256,
+    "coarse_trials": 4,
+    "confirmation_trials": 12,
+    "local_points_per_budget_leader": 64,
+    "local_trials": 8,
+    "final_development_trials": 24,
+    "separate_thresholds_hysteresis_and_dwell": true,
+    "rule": "Deterministic Sobol sampling, independent per feature, then local refinement and full confirmation.",
+    "local_leaders_per_feature_budget": 2
+  },
+  "intervals": {
+    "control_cost": "0--20 s, failed trials have no finite full-horizon cost",
+    "distortion": ".35--20 s, same frozen diagnostic representation for all compared policies",
+    "recovery_cost": "5.5--20 s"
+  },
+  "seed_note": "Fresh pilot, development and assessment streams, disjoint from the archived B/C study. Entropies are identifiers, not dates.",
+  "sensor_controller_budgets_transmissions": [
+    350,
+    500
+  ],
+  "communication_objective": "N_reports + N_rate_instructions, equal weights. Fixed 100 Hz actuator stream excluded.",
+  "archival_reuse": "Matching pilot/development outcomes only. No archived assessment data enter selection. Source hashes and representative trajectory replays must pass before reuse.",
+  "diagnostic_representation": {
+    "features": [
+      "amplitude_uniform",
+      "stage_cost"
+    ],
+    "weights": [
+      0.5,
+      0.5
+    ],
+    "interval_seconds": [
+      0.35,
+      20.0
+    ],
+    "fixed_for_all_policies": true
+  },
+  "peak_and_estimation_metrics_grid_seconds": 0.01,
+  "primary_reference": "Development-count-matched preloaded calendar with common 350 ms initialization. Strict periodic match and fixed25 are secondary references.",
+  "interpretation": "Paired comparisons of complete resource policies. B decides each controller tick, C after acquisitions. No claim that feature identity alone explains cross-family differences."
+}

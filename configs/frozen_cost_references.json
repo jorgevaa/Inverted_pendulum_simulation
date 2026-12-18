@@ -1,0 +1,1207 @@
+{
+  "frozen_utc": "2026-11-20T09:19:03.946212+00:00",
+  "numerical_sources": {
+    "plant.py": "516df414d229d7eaf5819b4ee43bc14d921d29427038b919b58ec0bf2bab5651",
+    "model.py": "5155a26ff482a0b9dca162c14a3adfc871fcab44e4f2dae22f168f920c991c0d",
+    "motion_features.py": "b7c7653aa577c457b11613b11ceb4412015af4d7e30743aa5d361308903004b1",
+    "features.py": "c30b705cb68e4097b9a2f4ea67ec4ab3cce539c633e49d04130c59ddd1df22d9",
+    "forecasting.py": "650812298e95d14ae9b8f6ae05f86d103c36af7867acc45948d185d664ed7757",
+    "policies.py": "f1fc4e654cd27c2f7fe3d40dd0cc259802cacc94e6953e6a6581e3d6fa36a9e1",
+    "simulation.py": "facb2c408d4882ef90901558792c7be34c5a613a49df06e963b94b6c64ed1ba8",
+    "disturbances.py": "3b32e5282ce1f5fcddfc7223471cc501f11fa5c71241c18ad5aeb8b09b77f099",
+    "task_features.py": "ab6711f3dd5c3cd3ba42264192d42df8cb962c0acc51be7f5f3d57a99446ee6d",
+    "task_feature_study.py": "3ece1c6745180cd04bd1b7151dd9bd81102083e1e3d2259b0e997e36cd25ae15"
+  },
+  "adaptive_config_sha256": "385b1d7798a7b6367296aea658dbb78945d0a43ce2859a826e3400a1689f8abf",
+  "assessment_used_for_selection": false,
+  "cases": [
+    {
+      "label": "amplitude_uniform_350",
+      "condition": "nominal",
+      "adaptive_policy": {
+        "kind": "B",
+        "boundaries": [
+          0.6505911384151649,
+          0.9698896130904263,
+          1.744009332934614
+        ],
+        "hysteresis": [
+          0.3343970101792365,
+          0.3025351285934448,
+          0.4746552207041532
+        ],
+        "dwell": 0,
+        "feature": "amplitude_uniform"
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 15.0
+      },
+      "adaptive_development_cost": 0.6876824532632755,
+      "reference_development_cost": 0.6848352960732594,
+      "reference_development_transmissions": 304.0,
+      "development_mismatch_percent": -0.41402207901414245,
+      "within_tolerance": true
+    },
+    {
+      "label": "amplitude_uniform_500",
+      "condition": "nominal",
+      "adaptive_policy": {
+        "kind": "B",
+        "feature": "amplitude_uniform",
+        "boundaries": [
+          0.028221407962271454,
+          0.32980017996385347,
+          0.5487941460102315
+        ],
+        "hysteresis": [
+          0.20374308265745633,
+          0.20652171783149242,
+          0.39452850855886934
+        ],
+        "dwell": 0
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 20.669775546
+      },
+      "adaptive_development_cost": 0.5735214795981304,
+      "reference_development_cost": 0.5707407824635503,
+      "reference_development_transmissions": 415.0,
+      "development_mismatch_percent": -0.48484620602675665,
+      "within_tolerance": true
+    },
+    {
+      "label": "amplitude_recent_350",
+      "condition": "nominal",
+      "adaptive_policy": {
+        "kind": "B",
+        "boundaries": [
+          0.6961642300485252,
+          1.175445536804244,
+          1.8508941210459424
+        ],
+        "hysteresis": [
+          0.6252836104948074,
+          0.4760912018362431,
+          0.4410275625064972
+        ],
+        "dwell": 0,
+        "feature": "amplitude_recent"
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 14.934790558
+      },
+      "adaptive_development_cost": 0.6929239339158664,
+      "reference_development_cost": 0.6927450815921953,
+      "reference_development_transmissions": 302.0,
+      "development_mismatch_percent": -0.02581124924642131,
+      "within_tolerance": true
+    },
+    {
+      "label": "amplitude_recent_500",
+      "condition": "nominal",
+      "adaptive_policy": {
+        "kind": "B",
+        "boundaries": [
+          0.02793916635884976,
+          0.2982823986033003,
+          0.8140170873316154
+        ],
+        "hysteresis": [
+          0.23670301069505517,
+          0.5392895591445268,
+          0.4709565989673138
+        ],
+        "dwell": 10,
+        "feature": "amplitude_recent"
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 20.710826421
+      },
+      "adaptive_development_cost": 0.5600606065574251,
+      "reference_development_cost": 0.5615999538080493,
+      "reference_development_transmissions": 416.0,
+      "development_mismatch_percent": 0.2748536912971389,
+      "within_tolerance": true
+    },
+    {
+      "label": "stage_cost_350",
+      "condition": "nominal",
+      "adaptive_policy": {
+        "kind": "B",
+        "boundaries": [
+          0.2673511926154687,
+          0.3254782345499269,
+          2.3621492794923995
+        ],
+        "hysteresis": [
+          0.16877082269638777,
+          0.31211562639499,
+          0.465642163855955
+        ],
+        "dwell": 0,
+        "feature": "stage_cost"
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 14.934790558
+      },
+      "adaptive_development_cost": 0.6918794696962006,
+      "reference_development_cost": 0.6927450815921953,
+      "reference_development_transmissions": 302.0,
+      "development_mismatch_percent": 0.12511021556611546,
+      "within_tolerance": true
+    },
+    {
+      "label": "stage_cost_500",
+      "condition": "nominal",
+      "adaptive_policy": {
+        "kind": "B",
+        "boundaries": [
+          0.0011988225143515856,
+          0.14259851427593304,
+          0.15852783148964822
+        ],
+        "hysteresis": [
+          0.10236771097406738,
+          0.7840194631367922,
+          0.18503464660607272
+        ],
+        "dwell": 10,
+        "feature": "stage_cost"
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 20.627302434
+      },
+      "adaptive_development_cost": 0.5761471549919678,
+      "reference_development_cost": 0.5782656910918328,
+      "reference_development_transmissions": 414.0,
+      "development_mismatch_percent": 0.36770746527325926,
+      "within_tolerance": true
+    },
+    {
+      "label": "task_exceedance_350",
+      "condition": "nominal",
+      "adaptive_policy": {
+        "kind": "B_task",
+        "feature": "task_exceedance",
+        "boundaries": [
+          0.1354728575048388,
+          0.3173045860141016,
+          1.9152146382161732
+        ],
+        "hysteresis": [
+          0.25761349797248845,
+          0.17026055171154442,
+          0.0
+        ],
+        "dwell": 0
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 15.0
+      },
+      "adaptive_development_cost": 0.6862429418265134,
+      "reference_development_cost": 0.6848352960732594,
+      "reference_development_transmissions": 304.0,
+      "development_mismatch_percent": -0.2051235309622701,
+      "within_tolerance": true
+    },
+    {
+      "label": "task_exceedance_500",
+      "condition": "nominal",
+      "adaptive_policy": {
+        "kind": "B_task",
+        "feature": "task_exceedance",
+        "boundaries": [
+          0.19301026303872304,
+          0.23952077939610375,
+          1.1787026062197596
+        ],
+        "hysteresis": [
+          0.07222591154277314,
+          0.25238252269751194,
+          0.0
+        ],
+        "dwell": 20
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 15.0
+      },
+      "adaptive_development_cost": 0.6879964345214993,
+      "reference_development_cost": 0.6848352960732594,
+      "reference_development_transmissions": 304.0,
+      "development_mismatch_percent": -0.45947017885905606,
+      "within_tolerance": true
+    },
+    {
+      "label": "violation_duration_350",
+      "condition": "nominal",
+      "adaptive_policy": {
+        "kind": "B_task",
+        "feature": "violation_duration",
+        "boundaries": [
+          0.019073216885072884,
+          1.3725647026472507,
+          3.8124939425243545
+        ],
+        "hysteresis": [
+          0.13106628814712162,
+          0.21673388266935956,
+          0.3617051613982767
+        ],
+        "dwell": 20
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 16.734438893
+      },
+      "adaptive_development_cost": 0.6746334288903144,
+      "reference_development_cost": 0.6700953367663934,
+      "reference_development_transmissions": 338.0,
+      "development_mismatch_percent": -0.672675252897792,
+      "within_tolerance": true
+    },
+    {
+      "label": "violation_duration_500",
+      "condition": "nominal",
+      "adaptive_policy": {
+        "kind": "B_task",
+        "feature": "violation_duration",
+        "boundaries": [
+          0.019073216885072884,
+          1.3725647026472507,
+          3.8124939425243545
+        ],
+        "hysteresis": [
+          0.13106628814712162,
+          0.21673388266935956,
+          0.3617051613982767
+        ],
+        "dwell": 20
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 16.734438893
+      },
+      "adaptive_development_cost": 0.6746334288903144,
+      "reference_development_cost": 0.6700953367663934,
+      "reference_development_transmissions": 338.0,
+      "development_mismatch_percent": -0.672675252897792,
+      "within_tolerance": true
+    },
+    {
+      "label": "predicted_violation_350",
+      "condition": "nominal",
+      "adaptive_policy": {
+        "kind": "B_task",
+        "feature": "predicted_violation",
+        "boundaries": [
+          0.8255125192155638,
+          1.3216524847342335,
+          2.340974713389633
+        ],
+        "hysteresis": [
+          0.2767867382615805,
+          0.0558301951736212,
+          0.34311970770359035
+        ],
+        "dwell": 100,
+        "horizon": 5
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 17.063486966
+      },
+      "adaptive_development_cost": 0.6555503369331451,
+      "reference_development_cost": 0.6530473916367153,
+      "reference_development_transmissions": 344.0,
+      "development_mismatch_percent": -0.3818082541364065,
+      "within_tolerance": true
+    },
+    {
+      "label": "predicted_violation_500",
+      "condition": "nominal",
+      "adaptive_policy": {
+        "kind": "B_task",
+        "feature": "predicted_violation",
+        "boundaries": [
+          0.0009651078915818351,
+          0.09894513317719307,
+          1.2880819074965328
+        ],
+        "hysteresis": [
+          0.41735163470730186,
+          0.6005745283327997,
+          0.09191921493038535
+        ],
+        "dwell": 25,
+        "horizon": 20
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 20.669775546
+      },
+      "adaptive_development_cost": 0.5697909313715225,
+      "reference_development_cost": 0.5707407824635503,
+      "reference_development_transmissions": 415.0,
+      "development_mismatch_percent": 0.16670168648376116,
+      "within_tolerance": true
+    },
+    {
+      "label": "amplitude_cost_350",
+      "condition": "nominal",
+      "adaptive_policy": {
+        "kind": "B",
+        "boundaries": [
+          0.5263355398129872,
+          0.7935158499809244,
+          1.0251573006230603
+        ],
+        "hysteresis": [
+          0.2250840787775814,
+          0.486001710342541,
+          0.020444971648976296
+        ],
+        "dwell": 0,
+        "feature": "amplitude_cost",
+        "weight": 0.25
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 15.0
+      },
+      "adaptive_development_cost": 0.6848352960732594,
+      "reference_development_cost": 0.6848352960732594,
+      "reference_development_transmissions": 304.0,
+      "development_mismatch_percent": 0.0,
+      "within_tolerance": true
+    },
+    {
+      "label": "amplitude_cost_500",
+      "condition": "nominal",
+      "adaptive_policy": {
+        "kind": "B",
+        "boundaries": [
+          0.00021126944170063357,
+          0.16159282165311653,
+          0.7029457428867202
+        ],
+        "hysteresis": [
+          0.5035746364388615,
+          0.05186785091646007,
+          0.11667779651470467
+        ],
+        "dwell": 0,
+        "feature": "amplitude_cost",
+        "weight": 0.5
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 20.918041766
+      },
+      "adaptive_development_cost": 0.5524901415873527,
+      "reference_development_cost": 0.5439108389726163,
+      "reference_development_transmissions": 420.0,
+      "development_mismatch_percent": -1.5528426607011148,
+      "within_tolerance": false
+    },
+    {
+      "label": "amplitude_uniform_350",
+      "condition": "pulses",
+      "adaptive_policy": {
+        "kind": "B",
+        "boundaries": [
+          0.6505911384151649,
+          0.9698896130904263,
+          1.744009332934614
+        ],
+        "hysteresis": [
+          0.3343970101792365,
+          0.3025351285934448,
+          0.4746552207041532
+        ],
+        "dwell": 0,
+        "feature": "amplitude_uniform"
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 20.0
+      },
+      "adaptive_development_cost": 3.33782813572118,
+      "reference_development_cost": 3.349328057400902,
+      "reference_development_transmissions": 402.0,
+      "development_mismatch_percent": 0.34453306797468386,
+      "within_tolerance": true
+    },
+    {
+      "label": "amplitude_uniform_500",
+      "condition": "pulses",
+      "adaptive_policy": {
+        "kind": "B",
+        "feature": "amplitude_uniform",
+        "boundaries": [
+          0.028221407962271454,
+          0.32980017996385347,
+          0.5487941460102315
+        ],
+        "hysteresis": [
+          0.20374308265745633,
+          0.20652171783149242,
+          0.39452850855886934
+        ],
+        "dwell": 0
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 33.333333333333336
+      },
+      "adaptive_development_cost": 2.688116192560822,
+      "reference_development_cost": 2.6826304371082763,
+      "reference_development_transmissions": 664.0,
+      "development_mismatch_percent": -0.20407434275820924,
+      "within_tolerance": true
+    },
+    {
+      "label": "amplitude_recent_350",
+      "condition": "pulses",
+      "adaptive_policy": {
+        "kind": "B",
+        "boundaries": [
+          0.6961642300485252,
+          1.175445536804244,
+          1.8508941210459424
+        ],
+        "hysteresis": [
+          0.6252836104948074,
+          0.4760912018362431,
+          0.4410275625064972
+        ],
+        "dwell": 0,
+        "feature": "amplitude_recent"
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 19.207024307
+      },
+      "adaptive_development_cost": 3.423247175525237,
+      "reference_development_cost": 3.421629631576401,
+      "reference_development_transmissions": 386.0,
+      "development_mismatch_percent": -0.04725174274298194,
+      "within_tolerance": true
+    },
+    {
+      "label": "amplitude_recent_500",
+      "condition": "pulses",
+      "adaptive_policy": {
+        "kind": "B",
+        "boundaries": [
+          0.02793916635884976,
+          0.2982823986033003,
+          0.8140170873316154
+        ],
+        "hysteresis": [
+          0.23670301069505517,
+          0.5392895591445268,
+          0.4709565989673138
+        ],
+        "dwell": 10,
+        "feature": "amplitude_recent"
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 31.204620718
+      },
+      "adaptive_development_cost": 2.7805512009232696,
+      "reference_development_cost": 2.790061679190815,
+      "reference_development_transmissions": 622.0,
+      "development_mismatch_percent": 0.34203571811184386,
+      "within_tolerance": true
+    },
+    {
+      "label": "stage_cost_350",
+      "condition": "pulses",
+      "adaptive_policy": {
+        "kind": "B",
+        "boundaries": [
+          0.2673511926154687,
+          0.3254782345499269,
+          2.3621492794923995
+        ],
+        "hysteresis": [
+          0.16877082269638777,
+          0.31211562639499,
+          0.465642163855955
+        ],
+        "dwell": 0,
+        "feature": "stage_cost"
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 23.019250346
+      },
+      "adaptive_development_cost": 3.159030307487623,
+      "reference_development_cost": 3.1839787308515386,
+      "reference_development_transmissions": 461.0,
+      "development_mismatch_percent": 0.789749414710661,
+      "within_tolerance": true
+    },
+    {
+      "label": "stage_cost_500",
+      "condition": "pulses",
+      "adaptive_policy": {
+        "kind": "B",
+        "boundaries": [
+          0.0011988225143515856,
+          0.14259851427593304,
+          0.15852783148964822
+        ],
+        "hysteresis": [
+          0.10236771097406738,
+          0.7840194631367922,
+          0.18503464660607272
+        ],
+        "dwell": 10,
+        "feature": "stage_cost"
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 40.99637461
+      },
+      "adaptive_development_cost": 2.5297086129310977,
+      "reference_development_cost": 2.510782504291042,
+      "reference_development_transmissions": 814.0,
+      "development_mismatch_percent": -0.7481537021027274,
+      "within_tolerance": true
+    },
+    {
+      "label": "task_exceedance_350",
+      "condition": "pulses",
+      "adaptive_policy": {
+        "kind": "B_task",
+        "feature": "task_exceedance",
+        "boundaries": [
+          0.1354728575048388,
+          0.3173045860141016,
+          1.9152146382161732
+        ],
+        "hysteresis": [
+          0.25761349797248845,
+          0.17026055171154442,
+          0.0
+        ],
+        "dwell": 0
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 20.93537983
+      },
+      "adaptive_development_cost": 3.2646930160908005,
+      "reference_development_cost": 3.2478624424411286,
+      "reference_development_transmissions": 420.0,
+      "development_mismatch_percent": -0.5155331164896193,
+      "within_tolerance": true
+    },
+    {
+      "label": "task_exceedance_500",
+      "condition": "pulses",
+      "adaptive_policy": {
+        "kind": "B_task",
+        "feature": "task_exceedance",
+        "boundaries": [
+          0.19301026303872304,
+          0.23952077939610375,
+          1.1787026062197596
+        ],
+        "hysteresis": [
+          0.07222591154277314,
+          0.25238252269751194,
+          0.0
+        ],
+        "dwell": 20
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 20.0
+      },
+      "adaptive_development_cost": 3.3257530997808,
+      "reference_development_cost": 3.349328057400902,
+      "reference_development_transmissions": 402.0,
+      "development_mismatch_percent": 0.7088607275644199,
+      "within_tolerance": true
+    },
+    {
+      "label": "violation_duration_350",
+      "condition": "pulses",
+      "adaptive_policy": {
+        "kind": "B_task",
+        "feature": "violation_duration",
+        "boundaries": [
+          0.019073216885072884,
+          1.3725647026472507,
+          3.8124939425243545
+        ],
+        "hysteresis": [
+          0.13106628814712162,
+          0.21673388266935956,
+          0.3617051613982767
+        ],
+        "dwell": 20
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 20.0
+      },
+      "adaptive_development_cost": 3.351107570185517,
+      "reference_development_cost": 3.349328057400902,
+      "reference_development_transmissions": 402.0,
+      "development_mismatch_percent": -0.05310222806473863,
+      "within_tolerance": true
+    },
+    {
+      "label": "violation_duration_500",
+      "condition": "pulses",
+      "adaptive_policy": {
+        "kind": "B_task",
+        "feature": "violation_duration",
+        "boundaries": [
+          0.019073216885072884,
+          1.3725647026472507,
+          3.8124939425243545
+        ],
+        "hysteresis": [
+          0.13106628814712162,
+          0.21673388266935956,
+          0.3617051613982767
+        ],
+        "dwell": 20
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 20.0
+      },
+      "adaptive_development_cost": 3.351107570185517,
+      "reference_development_cost": 3.349328057400902,
+      "reference_development_transmissions": 402.0,
+      "development_mismatch_percent": -0.05310222806473863,
+      "within_tolerance": true
+    },
+    {
+      "label": "predicted_violation_350",
+      "condition": "pulses",
+      "adaptive_policy": {
+        "kind": "B_task",
+        "feature": "predicted_violation",
+        "boundaries": [
+          0.8255125192155638,
+          1.3216524847342335,
+          2.340974713389633
+        ],
+        "hysteresis": [
+          0.2767867382615805,
+          0.0558301951736212,
+          0.34311970770359035
+        ],
+        "dwell": 100,
+        "horizon": 5
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 19.635293436
+      },
+      "adaptive_development_cost": 3.3833250485094344,
+      "reference_development_cost": 3.375958334173213,
+      "reference_development_transmissions": 395.0,
+      "development_mismatch_percent": -0.21773593227369936,
+      "within_tolerance": true
+    },
+    {
+      "label": "predicted_violation_500",
+      "condition": "pulses",
+      "adaptive_policy": {
+        "kind": "B_task",
+        "feature": "predicted_violation",
+        "boundaries": [
+          0.0009651078915818351,
+          0.09894513317719307,
+          1.2880819074965328
+        ],
+        "hysteresis": [
+          0.41735163470730186,
+          0.6005745283327997,
+          0.09191921493038535
+        ],
+        "dwell": 25,
+        "horizon": 20
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 25.0
+      },
+      "adaptive_development_cost": 3.0805890432623286,
+      "reference_development_cost": 3.0659637059637372,
+      "reference_development_transmissions": 500.0,
+      "development_mismatch_percent": -0.4747578171966471,
+      "within_tolerance": true
+    },
+    {
+      "label": "amplitude_cost_350",
+      "condition": "pulses",
+      "adaptive_policy": {
+        "kind": "B",
+        "boundaries": [
+          0.5263355398129872,
+          0.7935158499809244,
+          1.0251573006230603
+        ],
+        "hysteresis": [
+          0.2250840787775814,
+          0.486001710342541,
+          0.020444971648976296
+        ],
+        "dwell": 0,
+        "feature": "amplitude_cost",
+        "weight": 0.25
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 23.357827986
+      },
+      "adaptive_development_cost": 3.14721078038323,
+      "reference_development_cost": 3.126622053536965,
+      "reference_development_transmissions": 468.0,
+      "development_mismatch_percent": -0.6541896391114244,
+      "within_tolerance": true
+    },
+    {
+      "label": "amplitude_cost_500",
+      "condition": "pulses",
+      "adaptive_policy": {
+        "kind": "B",
+        "boundaries": [
+          0.00021126944170063357,
+          0.16159282165311653,
+          0.7029457428867202
+        ],
+        "hysteresis": [
+          0.5035746364388615,
+          0.05186785091646007,
+          0.11667779651470467
+        ],
+        "dwell": 0,
+        "feature": "amplitude_cost",
+        "weight": 0.5
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 33.333333333333336
+      },
+      "adaptive_development_cost": 2.709092298209756,
+      "reference_development_cost": 2.6826304371082763,
+      "reference_development_transmissions": 664.0,
+      "development_mismatch_percent": -0.9767796069172885,
+      "within_tolerance": true
+    },
+    {
+      "label": "amplitude_uniform_350",
+      "condition": "recovery",
+      "adaptive_policy": {
+        "kind": "B",
+        "boundaries": [
+          0.6505911384151649,
+          0.9698896130904263,
+          1.744009332934614
+        ],
+        "hysteresis": [
+          0.3343970101792365,
+          0.3025351285934448,
+          0.4746552207041532
+        ],
+        "dwell": 0,
+        "feature": "amplitude_uniform"
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 33.333333333333336
+      },
+      "adaptive_development_cost": 6.73983682146766,
+      "reference_development_cost": 6.702629522486522,
+      "reference_development_transmissions": 664.0,
+      "development_mismatch_percent": -0.5520504422692363,
+      "within_tolerance": true
+    },
+    {
+      "label": "amplitude_uniform_500",
+      "condition": "recovery",
+      "adaptive_policy": {
+        "kind": "B",
+        "feature": "amplitude_uniform",
+        "boundaries": [
+          0.028221407962271454,
+          0.32980017996385347,
+          0.5487941460102315
+        ],
+        "hysteresis": [
+          0.20374308265745633,
+          0.20652171783149242,
+          0.39452850855886934
+        ],
+        "dwell": 0
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 43.120448479
+      },
+      "adaptive_development_cost": 6.130191633853104,
+      "reference_development_cost": 6.090059379112181,
+      "reference_development_transmissions": 856.0,
+      "development_mismatch_percent": -0.6546655820561686,
+      "within_tolerance": true
+    },
+    {
+      "label": "amplitude_recent_350",
+      "condition": "recovery",
+      "adaptive_policy": {
+        "kind": "B",
+        "boundaries": [
+          0.6961642300485252,
+          1.175445536804244,
+          1.8508941210459424
+        ],
+        "hysteresis": [
+          0.6252836104948074,
+          0.4760912018362431,
+          0.4410275625064972
+        ],
+        "dwell": 0,
+        "feature": "amplitude_recent"
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 38.412757199
+      },
+      "adaptive_development_cost": 6.436598112188868,
+      "reference_development_cost": 6.420887690531519,
+      "reference_development_transmissions": 764.0,
+      "development_mismatch_percent": -0.2440795802925555,
+      "within_tolerance": true
+    },
+    {
+      "label": "amplitude_recent_500",
+      "condition": "recovery",
+      "adaptive_policy": {
+        "kind": "B",
+        "boundaries": [
+          0.02793916635884976,
+          0.2982823986033003,
+          0.8140170873316154
+        ],
+        "hysteresis": [
+          0.23670301069505517,
+          0.5392895591445268,
+          0.4709565989673138
+        ],
+        "dwell": 10,
+        "feature": "amplitude_recent"
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 43.120448479
+      },
+      "adaptive_development_cost": 6.111188000489993,
+      "reference_development_cost": 6.090059379112181,
+      "reference_development_transmissions": 856.0,
+      "development_mismatch_percent": -0.3457367270671141,
+      "within_tolerance": true
+    },
+    {
+      "label": "stage_cost_350",
+      "condition": "recovery",
+      "adaptive_policy": {
+        "kind": "B",
+        "boundaries": [
+          0.2673511926154687,
+          0.3254782345499269,
+          2.3621492794923995
+        ],
+        "hysteresis": [
+          0.16877082269638777,
+          0.31211562639499,
+          0.465642163855955
+        ],
+        "dwell": 0,
+        "feature": "stage_cost"
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 42.631559479
+      },
+      "adaptive_development_cost": 6.215641178916537,
+      "reference_development_cost": 6.17723182926365,
+      "reference_development_transmissions": 846.0,
+      "development_mismatch_percent": -0.6179467016721008,
+      "within_tolerance": true
+    },
+    {
+      "label": "stage_cost_500",
+      "condition": "recovery",
+      "adaptive_policy": {
+        "kind": "B",
+        "boundaries": [
+          0.0011988225143515856,
+          0.14259851427593304,
+          0.15852783148964822
+        ],
+        "hysteresis": [
+          0.10236771097406738,
+          0.7840194631367922,
+          0.18503464660607272
+        ],
+        "dwell": 10,
+        "feature": "stage_cost"
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 48.333333333
+      },
+      "adaptive_development_cost": 5.916367236838049,
+      "reference_development_cost": 5.895147713891497,
+      "reference_development_transmissions": 958.0,
+      "development_mismatch_percent": -0.3586579753607877,
+      "within_tolerance": true
+    },
+    {
+      "label": "task_exceedance_350",
+      "condition": "recovery",
+      "adaptive_policy": {
+        "kind": "B_task",
+        "feature": "task_exceedance",
+        "boundaries": [
+          0.1354728575048388,
+          0.3173045860141016,
+          1.9152146382161732
+        ],
+        "hysteresis": [
+          0.25761349797248845,
+          0.17026055171154442,
+          0.0
+        ],
+        "dwell": 0
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 25.0
+      },
+      "adaptive_development_cost": 7.464860769569047,
+      "reference_development_cost": 7.52439241960568,
+      "reference_development_transmissions": 500.0,
+      "development_mismatch_percent": 0.7974917667495696,
+      "within_tolerance": true
+    },
+    {
+      "label": "task_exceedance_500",
+      "condition": "recovery",
+      "adaptive_policy": {
+        "kind": "B_task",
+        "feature": "task_exceedance",
+        "boundaries": [
+          0.19301026303872304,
+          0.23952077939610375,
+          1.1787026062197596
+        ],
+        "hysteresis": [
+          0.07222591154277314,
+          0.25238252269751194,
+          0.0
+        ],
+        "dwell": 20
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 30.607901505
+      },
+      "adaptive_development_cost": 6.901647814303594,
+      "reference_development_cost": 6.928297440307645,
+      "reference_development_transmissions": 611.0,
+      "development_mismatch_percent": 0.3861342496906284,
+      "within_tolerance": true
+    },
+    {
+      "label": "violation_duration_350",
+      "condition": "recovery",
+      "adaptive_policy": {
+        "kind": "B_task",
+        "feature": "violation_duration",
+        "boundaries": [
+          0.019073216885072884,
+          1.3725647026472507,
+          3.8124939425243545
+        ],
+        "hysteresis": [
+          0.13106628814712162,
+          0.21673388266935956,
+          0.3617051613982767
+        ],
+        "dwell": 20
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 20.845273333
+      },
+      "adaptive_development_cost": 8.08096812761741,
+      "reference_development_cost": 8.06729020943916,
+      "reference_development_transmissions": 419.0,
+      "development_mismatch_percent": -0.1692608851098676,
+      "within_tolerance": true
+    },
+    {
+      "label": "violation_duration_500",
+      "condition": "recovery",
+      "adaptive_policy": {
+        "kind": "B_task",
+        "feature": "violation_duration",
+        "boundaries": [
+          0.019073216885072884,
+          1.3725647026472507,
+          3.8124939425243545
+        ],
+        "hysteresis": [
+          0.13106628814712162,
+          0.21673388266935956,
+          0.3617051613982767
+        ],
+        "dwell": 20
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 20.845273333
+      },
+      "adaptive_development_cost": 8.08096812761741,
+      "reference_development_cost": 8.06729020943916,
+      "reference_development_transmissions": 419.0,
+      "development_mismatch_percent": -0.1692608851098676,
+      "within_tolerance": true
+    },
+    {
+      "label": "predicted_violation_350",
+      "condition": "recovery",
+      "adaptive_policy": {
+        "kind": "B_task",
+        "feature": "predicted_violation",
+        "boundaries": [
+          0.8255125192155638,
+          1.3216524847342335,
+          2.340974713389633
+        ],
+        "hysteresis": [
+          0.2767867382615805,
+          0.0558301951736212,
+          0.34311970770359035
+        ],
+        "dwell": 100,
+        "horizon": 5
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 20.0
+      },
+      "adaptive_development_cost": 8.148189708564523,
+      "reference_development_cost": 8.194202677432374,
+      "reference_development_transmissions": 402.0,
+      "development_mismatch_percent": 0.5647017376078978,
+      "within_tolerance": true
+    },
+    {
+      "label": "predicted_violation_500",
+      "condition": "recovery",
+      "adaptive_policy": {
+        "kind": "B_task",
+        "feature": "predicted_violation",
+        "boundaries": [
+          0.0009651078915818351,
+          0.09894513317719307,
+          1.2880819074965328
+        ],
+        "hysteresis": [
+          0.41735163470730186,
+          0.6005745283327997,
+          0.09191921493038535
+        ],
+        "dwell": 25,
+        "horizon": 20
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 25.0
+      },
+      "adaptive_development_cost": 7.490230146031401,
+      "reference_development_cost": 7.52439241960568,
+      "reference_development_transmissions": 500.0,
+      "development_mismatch_percent": 0.4560911067916784,
+      "within_tolerance": true
+    },
+    {
+      "label": "amplitude_cost_350",
+      "condition": "recovery",
+      "adaptive_policy": {
+        "kind": "B",
+        "boundaries": [
+          0.5263355398129872,
+          0.7935158499809244,
+          1.0251573006230603
+        ],
+        "hysteresis": [
+          0.2250840787775814,
+          0.486001710342541,
+          0.020444971648976296
+        ],
+        "dwell": 0,
+        "feature": "amplitude_cost",
+        "weight": 0.25
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 42.631559479
+      },
+      "adaptive_development_cost": 6.190035946170077,
+      "reference_development_cost": 6.17723182926365,
+      "reference_development_transmissions": 846.0,
+      "development_mismatch_percent": -0.20685044509878292,
+      "within_tolerance": true
+    },
+    {
+      "label": "amplitude_cost_500",
+      "condition": "recovery",
+      "adaptive_policy": {
+        "kind": "B",
+        "boundaries": [
+          0.00021126944170063357,
+          0.16159282165311653,
+          0.7029457428867202
+        ],
+        "hysteresis": [
+          0.5035746364388615,
+          0.05186785091646007,
+          0.11667779651470467
+        ],
+        "dwell": 0,
+        "feature": "amplitude_cost",
+        "weight": 0.5
+      },
+      "reference_policy": {
+        "kind": "fixed_startup",
+        "frequency": 46.98715359
+      },
+      "adaptive_development_cost": 5.9875198654119925,
+      "reference_development_cost": 6.004308625953798,
+      "reference_development_transmissions": 932.0,
+      "development_mismatch_percent": 0.2803959054697991,
+      "within_tolerance": true
+    }
+  ]
+}

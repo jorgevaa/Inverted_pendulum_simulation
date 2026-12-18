@@ -1,0 +1,1198 @@
+{
+  "labels": {
+    "amplitude_uniform_350": {
+      "kind": "B",
+      "boundaries": [
+        0.6505911384151649,
+        0.9698896130904263,
+        1.744009332934614
+      ],
+      "hysteresis": [
+        0.3343970101792365,
+        0.3025351285934448,
+        0.4746552207041532
+      ],
+      "dwell": 0,
+      "feature": "amplitude_uniform"
+    },
+    "amplitude_uniform_500": {
+      "kind": "B",
+      "feature": "amplitude_uniform",
+      "boundaries": [
+        0.028221407962271454,
+        0.32980017996385347,
+        0.5487941460102315
+      ],
+      "hysteresis": [
+        0.20374308265745633,
+        0.20652171783149242,
+        0.39452850855886934
+      ],
+      "dwell": 0
+    },
+    "amplitude_recent_350": {
+      "kind": "B",
+      "boundaries": [
+        0.6961642300485252,
+        1.175445536804244,
+        1.8508941210459424
+      ],
+      "hysteresis": [
+        0.6252836104948074,
+        0.4760912018362431,
+        0.4410275625064972
+      ],
+      "dwell": 0,
+      "feature": "amplitude_recent"
+    },
+    "amplitude_recent_500": {
+      "kind": "B",
+      "boundaries": [
+        0.02793916635884976,
+        0.2982823986033003,
+        0.8140170873316154
+      ],
+      "hysteresis": [
+        0.23670301069505517,
+        0.5392895591445268,
+        0.4709565989673138
+      ],
+      "dwell": 10,
+      "feature": "amplitude_recent"
+    },
+    "stage_cost_350": {
+      "kind": "B",
+      "boundaries": [
+        0.2673511926154687,
+        0.3254782345499269,
+        2.3621492794923995
+      ],
+      "hysteresis": [
+        0.16877082269638777,
+        0.31211562639499,
+        0.465642163855955
+      ],
+      "dwell": 0,
+      "feature": "stage_cost"
+    },
+    "stage_cost_500": {
+      "kind": "B",
+      "boundaries": [
+        0.0011988225143515856,
+        0.14259851427593304,
+        0.15852783148964822
+      ],
+      "hysteresis": [
+        0.10236771097406738,
+        0.7840194631367922,
+        0.18503464660607272
+      ],
+      "dwell": 10,
+      "feature": "stage_cost"
+    },
+    "amplitude_cost_350": {
+      "kind": "B",
+      "boundaries": [
+        0.5263355398129872,
+        0.7935158499809244,
+        1.0251573006230603
+      ],
+      "hysteresis": [
+        0.2250840787775814,
+        0.486001710342541,
+        0.020444971648976296
+      ],
+      "dwell": 0,
+      "feature": "amplitude_cost",
+      "weight": 0.25
+    },
+    "amplitude_cost_500": {
+      "kind": "B",
+      "boundaries": [
+        0.00021126944170063357,
+        0.16159282165311653,
+        0.7029457428867202
+      ],
+      "hysteresis": [
+        0.5035746364388615,
+        0.05186785091646007,
+        0.11667779651470467
+      ],
+      "dwell": 0,
+      "feature": "amplitude_cost",
+      "weight": 0.5
+    },
+    "innovation_activity_350": {
+      "kind": "C_activity",
+      "boundaries": [
+        1.9002122151115037,
+        1.9614903467997424,
+        2.2217777159745817
+      ],
+      "hysteresis": [
+        0.03681591614149515,
+        0.0669063630442771,
+        0.041419007675722486
+      ],
+      "dwell": 0,
+      "tau": 0.05,
+      "adaptation": 0.5
+    },
+    "innovation_activity_500": {
+      "kind": "C_activity",
+      "boundaries": [
+        0.960869884295773,
+        1.400203502273277,
+        1.613849693793677
+      ],
+      "hysteresis": [
+        0.3857796363998205,
+        0.17861169452391523,
+        0.2873495056715223
+      ],
+      "dwell": 10,
+      "tau": 0.8,
+      "adaptation": 0.5
+    },
+    "query_value_350": {
+      "kind": "C_query",
+      "threshold": 0.0033116768521868896,
+      "tau": 0.05,
+      "adaptation": 0.1,
+      "dwell": 0,
+      "log_hysteresis": 0.0,
+      "horizon": 20
+    },
+    "query_value_500": {
+      "kind": "C_query",
+      "threshold": 0.0019015972625039254,
+      "tau": 0.05,
+      "adaptation": 0.1,
+      "dwell": 25,
+      "log_hysteresis": 0.0,
+      "horizon": 20
+    },
+    "B_selected_350": {
+      "kind": "B",
+      "boundaries": [
+        0.5263355398129872,
+        0.7935158499809244,
+        1.0251573006230603
+      ],
+      "hysteresis": [
+        0.2250840787775814,
+        0.486001710342541,
+        0.020444971648976296
+      ],
+      "dwell": 0,
+      "feature": "amplitude_cost",
+      "weight": 0.25
+    },
+    "B_selected_500": {
+      "kind": "B",
+      "boundaries": [
+        0.0011988225143515856,
+        0.14259851427593304,
+        0.15852783148964822
+      ],
+      "hysteresis": [
+        0.10236771097406738,
+        0.7840194631367922,
+        0.18503464660607272
+      ],
+      "dwell": 10,
+      "feature": "stage_cost"
+    },
+    "C_selected_350": {
+      "kind": "C_query",
+      "threshold": 0.0033116768521868896,
+      "tau": 0.05,
+      "adaptation": 0.1,
+      "dwell": 0,
+      "log_hysteresis": 0.0,
+      "horizon": 20
+    },
+    "C_selected_500": {
+      "kind": "C_activity",
+      "boundaries": [
+        0.960869884295773,
+        1.400203502273277,
+        1.613849693793677
+      ],
+      "hysteresis": [
+        0.3857796363998205,
+        0.17861169452391523,
+        0.2873495056715223
+      ],
+      "dwell": 10,
+      "tau": 0.8,
+      "adaptation": 0.5
+    },
+    "fixed_5": {
+      "kind": "fixed",
+      "frequency": 5.0
+    },
+    "fixed_7.5": {
+      "kind": "fixed",
+      "frequency": 7.5
+    },
+    "fixed_10": {
+      "kind": "fixed",
+      "frequency": 10.0
+    },
+    "fixed_12.5": {
+      "kind": "fixed",
+      "frequency": 12.5
+    },
+    "fixed_15": {
+      "kind": "fixed",
+      "frequency": 15.0
+    },
+    "fixed_16.6667": {
+      "kind": "fixed",
+      "frequency": 16.666666666666668
+    },
+    "fixed_20": {
+      "kind": "fixed",
+      "frequency": 20.0
+    },
+    "fixed_25": {
+      "kind": "fixed",
+      "frequency": 25.0
+    },
+    "fixed_33.3333": {
+      "kind": "fixed",
+      "frequency": 33.333333333333336
+    },
+    "fixed_50": {
+      "kind": "fixed",
+      "frequency": 50.0
+    },
+    "fixed_100": {
+      "kind": "fixed",
+      "frequency": 100.0
+    },
+    "matched_amplitude_uniform_350_nominal": {
+      "kind": "fixed",
+      "frequency": 15.291666666666666
+    },
+    "matched_startup_amplitude_uniform_350_nominal": {
+      "kind": "fixed_startup",
+      "frequency": 15.12455516014262
+    },
+    "matched_amplitude_uniform_350_pulses": {
+      "kind": "fixed",
+      "frequency": 18.002083333333335
+    },
+    "matched_startup_amplitude_uniform_350_pulses": {
+      "kind": "fixed_startup",
+      "frequency": 17.86985256736064
+    },
+    "matched_amplitude_uniform_350_recovery": {
+      "kind": "fixed",
+      "frequency": 18.5
+    },
+    "matched_startup_amplitude_uniform_350_recovery": {
+      "kind": "fixed_startup",
+      "frequency": 18.37824097610357
+    },
+    "matched_amplitude_uniform_500_nominal": {
+      "kind": "fixed",
+      "frequency": 21.595833333333335
+    },
+    "matched_startup_amplitude_uniform_500_nominal": {
+      "kind": "fixed_startup",
+      "frequency": 21.530249110318465
+    },
+    "matched_amplitude_uniform_500_pulses": {
+      "kind": "fixed",
+      "frequency": 27.20625
+    },
+    "matched_startup_amplitude_uniform_500_pulses": {
+      "kind": "fixed_startup",
+      "frequency": 27.22419928825505
+    },
+    "matched_amplitude_uniform_500_recovery": {
+      "kind": "fixed",
+      "frequency": 26.00416666666667
+    },
+    "matched_startup_amplitude_uniform_500_recovery": {
+      "kind": "fixed_startup",
+      "frequency": 26.00406710726864
+    },
+    "matched_amplitude_recent_350_nominal": {
+      "kind": "fixed",
+      "frequency": 15.302083333333334
+    },
+    "matched_startup_amplitude_recent_350_nominal": {
+      "kind": "fixed_startup",
+      "frequency": 15.12455516014262
+    },
+    "matched_amplitude_recent_350_pulses": {
+      "kind": "fixed",
+      "frequency": 17.947916666666664
+    },
+    "matched_startup_amplitude_recent_350_pulses": {
+      "kind": "fixed_startup",
+      "frequency": 17.81901372648761
+    },
+    "matched_amplitude_recent_350_recovery": {
+      "kind": "fixed",
+      "frequency": 18.34375
+    },
+    "matched_startup_amplitude_recent_350_recovery": {
+      "kind": "fixed_startup",
+      "frequency": 18.225724453480268
+    },
+    "matched_amplitude_recent_500_nominal": {
+      "kind": "fixed",
+      "frequency": 22.3875
+    },
+    "matched_startup_amplitude_recent_500_nominal": {
+      "kind": "fixed_startup",
+      "frequency": 22.343670564309406
+    },
+    "matched_amplitude_recent_500_pulses": {
+      "kind": "fixed",
+      "frequency": 26.45416666666667
+    },
+    "matched_startup_amplitude_recent_500_pulses": {
+      "kind": "fixed_startup",
+      "frequency": 26.461616675138544
+    },
+    "matched_amplitude_recent_500_recovery": {
+      "kind": "fixed",
+      "frequency": 25.341666666666665
+    },
+    "matched_startup_amplitude_recent_500_recovery": {
+      "kind": "fixed_startup",
+      "frequency": 25.343162175901
+    },
+    "matched_stage_cost_350_nominal": {
+      "kind": "fixed",
+      "frequency": 15.258333333333335
+    },
+    "matched_startup_stage_cost_350_nominal": {
+      "kind": "fixed_startup",
+      "frequency": 15.073716319268186
+    },
+    "matched_stage_cost_350_pulses": {
+      "kind": "fixed",
+      "frequency": 17.579166666666666
+    },
+    "matched_startup_stage_cost_350_pulses": {
+      "kind": "fixed_startup",
+      "frequency": 17.46314184036376
+    },
+    "matched_stage_cost_350_recovery": {
+      "kind": "fixed",
+      "frequency": 18.522916666666667
+    },
+    "matched_startup_stage_cost_350_recovery": {
+      "kind": "fixed_startup",
+      "frequency": 18.37824097610357
+    },
+    "matched_stage_cost_500_nominal": {
+      "kind": "fixed",
+      "frequency": 20.710416666666667
+    },
+    "matched_startup_stage_cost_500_nominal": {
+      "kind": "fixed_startup",
+      "frequency": 20.615149974578657
+    },
+    "matched_stage_cost_500_pulses": {
+      "kind": "fixed",
+      "frequency": 27.175
+    },
+    "matched_startup_stage_cost_500_pulses": {
+      "kind": "fixed_startup",
+      "frequency": 27.22419928825505
+    },
+    "matched_stage_cost_500_recovery": {
+      "kind": "fixed",
+      "frequency": 24.75625
+    },
+    "matched_startup_stage_cost_500_recovery": {
+      "kind": "fixed_startup",
+      "frequency": 24.733096085407794
+    },
+    "matched_amplitude_cost_350_nominal": {
+      "kind": "fixed",
+      "frequency": 15.25
+    },
+    "matched_startup_amplitude_cost_350_nominal": {
+      "kind": "fixed_startup",
+      "frequency": 15.073716319268186
+    },
+    "matched_amplitude_cost_350_pulses": {
+      "kind": "fixed",
+      "frequency": 18.40625
+    },
+    "matched_startup_amplitude_cost_350_pulses": {
+      "kind": "fixed_startup",
+      "frequency": 18.276563294354702
+    },
+    "matched_amplitude_cost_350_recovery": {
+      "kind": "fixed",
+      "frequency": 18.59375
+    },
+    "matched_startup_amplitude_cost_350_recovery": {
+      "kind": "fixed_startup",
+      "frequency": 18.479918657852437
+    },
+    "matched_amplitude_cost_500_nominal": {
+      "kind": "fixed",
+      "frequency": 22.7875
+    },
+    "matched_startup_amplitude_cost_500_nominal": {
+      "kind": "fixed_startup",
+      "frequency": 22.750381291304876
+    },
+    "matched_amplitude_cost_500_pulses": {
+      "kind": "fixed",
+      "frequency": 26.197916666666668
+    },
+    "matched_startup_amplitude_cost_500_pulses": {
+      "kind": "fixed_startup",
+      "frequency": 26.207422470766375
+    },
+    "matched_amplitude_cost_500_recovery": {
+      "kind": "fixed",
+      "frequency": 25.535416666666666
+    },
+    "matched_startup_amplitude_cost_500_recovery": {
+      "kind": "fixed_startup",
+      "frequency": 25.546517539398735
+    },
+    "matched_innovation_activity_350_nominal": {
+      "kind": "fixed",
+      "frequency": 15.316666666666666
+    },
+    "matched_startup_innovation_activity_350_nominal": {
+      "kind": "fixed_startup",
+      "frequency": 15.12455516014262
+    },
+    "matched_innovation_activity_350_pulses": {
+      "kind": "fixed",
+      "frequency": 17.552083333333336
+    },
+    "matched_startup_innovation_activity_350_pulses": {
+      "kind": "fixed_startup",
+      "frequency": 17.412302999489327
+    },
+    "matched_innovation_activity_350_recovery": {
+      "kind": "fixed",
+      "frequency": 17.43125
+    },
+    "matched_startup_innovation_activity_350_recovery": {
+      "kind": "fixed_startup",
+      "frequency": 17.31062531774046
+    },
+    "matched_innovation_activity_500_nominal": {
+      "kind": "fixed",
+      "frequency": 22.197916666666664
+    },
+    "matched_startup_innovation_activity_500_nominal": {
+      "kind": "fixed_startup",
+      "frequency": 22.14031520081167
+    },
+    "matched_innovation_activity_500_pulses": {
+      "kind": "fixed",
+      "frequency": 24.858333333333334
+    },
+    "matched_startup_innovation_activity_500_pulses": {
+      "kind": "fixed_startup",
+      "frequency": 24.834773767156662
+    },
+    "matched_innovation_activity_500_recovery": {
+      "kind": "fixed",
+      "frequency": 24.922916666666666
+    },
+    "matched_startup_innovation_activity_500_recovery": {
+      "kind": "fixed_startup",
+      "frequency": 24.885612608031096
+    },
+    "matched_query_value_350_nominal": {
+      "kind": "fixed",
+      "frequency": 15.845833333333335
+    },
+    "matched_startup_query_value_350_nominal": {
+      "kind": "fixed_startup",
+      "frequency": 15.683782409761392
+    },
+    "matched_query_value_350_pulses": {
+      "kind": "fixed",
+      "frequency": 19.01875
+    },
+    "matched_startup_query_value_350_pulses": {
+      "kind": "fixed_startup",
+      "frequency": 18.886629384847907
+    },
+    "matched_query_value_350_recovery": {
+      "kind": "fixed",
+      "frequency": 17.51875
+    },
+    "matched_startup_query_value_350_recovery": {
+      "kind": "fixed_startup",
+      "frequency": 17.361464158614893
+    },
+    "matched_query_value_500_nominal": {
+      "kind": "fixed",
+      "frequency": 23.6625
+    },
+    "matched_startup_query_value_500_nominal": {
+      "kind": "fixed_startup",
+      "frequency": 23.61464158617025
+    },
+    "matched_query_value_500_pulses": {
+      "kind": "fixed",
+      "frequency": 25.87708333333333
+    },
+    "matched_startup_query_value_500_pulses": {
+      "kind": "fixed_startup",
+      "frequency": 25.90238942551977
+    },
+    "matched_query_value_500_recovery": {
+      "kind": "fixed",
+      "frequency": 24.754166666666666
+    },
+    "matched_startup_query_value_500_recovery": {
+      "kind": "fixed_startup",
+      "frequency": 24.733096085407794
+    },
+    "matched_B_selected_350_nominal": {
+      "kind": "fixed",
+      "frequency": 15.25
+    },
+    "matched_startup_B_selected_350_nominal": {
+      "kind": "fixed_startup",
+      "frequency": 15.073716319268186
+    },
+    "matched_B_selected_350_pulses": {
+      "kind": "fixed",
+      "frequency": 18.40625
+    },
+    "matched_startup_B_selected_350_pulses": {
+      "kind": "fixed_startup",
+      "frequency": 18.276563294354702
+    },
+    "matched_B_selected_350_recovery": {
+      "kind": "fixed",
+      "frequency": 18.59375
+    },
+    "matched_startup_B_selected_350_recovery": {
+      "kind": "fixed_startup",
+      "frequency": 18.479918657852437
+    },
+    "matched_B_selected_500_nominal": {
+      "kind": "fixed",
+      "frequency": 20.710416666666667
+    },
+    "matched_startup_B_selected_500_nominal": {
+      "kind": "fixed_startup",
+      "frequency": 20.615149974578657
+    },
+    "matched_B_selected_500_pulses": {
+      "kind": "fixed",
+      "frequency": 27.175
+    },
+    "matched_startup_B_selected_500_pulses": {
+      "kind": "fixed_startup",
+      "frequency": 27.22419928825505
+    },
+    "matched_B_selected_500_recovery": {
+      "kind": "fixed",
+      "frequency": 24.75625
+    },
+    "matched_startup_B_selected_500_recovery": {
+      "kind": "fixed_startup",
+      "frequency": 24.733096085407794
+    },
+    "matched_C_selected_350_nominal": {
+      "kind": "fixed",
+      "frequency": 15.845833333333335
+    },
+    "matched_startup_C_selected_350_nominal": {
+      "kind": "fixed_startup",
+      "frequency": 15.683782409761392
+    },
+    "matched_C_selected_350_pulses": {
+      "kind": "fixed",
+      "frequency": 19.01875
+    },
+    "matched_startup_C_selected_350_pulses": {
+      "kind": "fixed_startup",
+      "frequency": 18.886629384847907
+    },
+    "matched_C_selected_350_recovery": {
+      "kind": "fixed",
+      "frequency": 17.51875
+    },
+    "matched_startup_C_selected_350_recovery": {
+      "kind": "fixed_startup",
+      "frequency": 17.361464158614893
+    },
+    "matched_C_selected_500_nominal": {
+      "kind": "fixed",
+      "frequency": 22.197916666666664
+    },
+    "matched_startup_C_selected_500_nominal": {
+      "kind": "fixed_startup",
+      "frequency": 22.14031520081167
+    },
+    "matched_C_selected_500_pulses": {
+      "kind": "fixed",
+      "frequency": 24.858333333333334
+    },
+    "matched_startup_C_selected_500_pulses": {
+      "kind": "fixed_startup",
+      "frequency": 24.834773767156662
+    },
+    "matched_C_selected_500_recovery": {
+      "kind": "fixed",
+      "frequency": 24.922916666666666
+    },
+    "matched_startup_C_selected_500_recovery": {
+      "kind": "fixed_startup",
+      "frequency": 24.885612608031096
+    },
+    "startup_5": {
+      "kind": "fixed_startup",
+      "frequency": 5.0
+    },
+    "startup_7.5": {
+      "kind": "fixed_startup",
+      "frequency": 7.5
+    },
+    "startup_10": {
+      "kind": "fixed_startup",
+      "frequency": 10.0
+    },
+    "startup_12.5": {
+      "kind": "fixed_startup",
+      "frequency": 12.5
+    },
+    "startup_15": {
+      "kind": "fixed_startup",
+      "frequency": 15.0
+    },
+    "startup_16.6667": {
+      "kind": "fixed_startup",
+      "frequency": 16.666666666666668
+    },
+    "startup_20": {
+      "kind": "fixed_startup",
+      "frequency": 20.0
+    },
+    "startup_25": {
+      "kind": "fixed_startup",
+      "frequency": 25.0
+    },
+    "startup_33.3333": {
+      "kind": "fixed_startup",
+      "frequency": 33.333333333333336
+    },
+    "startup_50": {
+      "kind": "fixed_startup",
+      "frequency": 50.0
+    },
+    "startup_100": {
+      "kind": "fixed_startup",
+      "frequency": 100.0
+    }
+  },
+  "selections": {
+    "amplitude_uniform": {
+      "350": {
+        "policy": {
+          "kind": "B",
+          "boundaries": [
+            0.6505911384151649,
+            0.9698896130904263,
+            1.744009332934614
+          ],
+          "hysteresis": [
+            0.3343970101792365,
+            0.3025351285934448,
+            0.4746552207041532
+          ],
+          "dwell": 0,
+          "feature": "amplitude_uniform"
+        },
+        "trials": 24,
+        "mean_J_ratio": 1.1101844776063992,
+        "mean_transmissions": 345.2916666666667,
+        "failures": 0,
+        "feasible": true,
+        "budget": 350.0,
+        "violation": 0.0,
+        "conditions": {
+          "nominal": {
+            "J_ratio": 1.3461499613682988,
+            "transmissions": 305.8333333333333
+          },
+          "pulses": {
+            "J_ratio": 1.0886717703893976,
+            "transmissions": 360.0416666666667
+          },
+          "recovery": {
+            "J_ratio": 0.8957317010615011,
+            "transmissions": 370.0
+          }
+        }
+      },
+      "500": {
+        "policy": {
+          "kind": "B",
+          "feature": "amplitude_uniform",
+          "boundaries": [
+            0.028221407962271454,
+            0.32980017996385347,
+            0.5487941460102315
+          ],
+          "hysteresis": [
+            0.20374308265745633,
+            0.20652171783149242,
+            0.39452850855886934
+          ],
+          "dwell": 0
+        },
+        "trials": 24,
+        "mean_J_ratio": 0.9380492428412923,
+        "mean_transmissions": 498.7083333333333,
+        "failures": 0,
+        "feasible": true,
+        "budget": 500.0,
+        "violation": 0.0,
+        "conditions": {
+          "nominal": {
+            "J_ratio": 1.1226779365116928,
+            "transmissions": 431.9166666666667
+          },
+          "pulses": {
+            "J_ratio": 0.8767606046125243,
+            "transmissions": 544.125
+          },
+          "recovery": {
+            "J_ratio": 0.8147091873996599,
+            "transmissions": 520.0833333333334
+          }
+        }
+      }
+    },
+    "amplitude_recent": {
+      "350": {
+        "policy": {
+          "kind": "B",
+          "boundaries": [
+            0.6961642300485252,
+            1.175445536804244,
+            1.8508941210459424
+          ],
+          "hysteresis": [
+            0.6252836104948074,
+            0.4760912018362431,
+            0.4410275625064972
+          ],
+          "dwell": 0,
+          "feature": "amplitude_recent"
+        },
+        "trials": 24,
+        "mean_J_ratio": 1.1094577945063193,
+        "mean_transmissions": 343.9583333333333,
+        "failures": 0,
+        "feasible": true,
+        "budget": 350.0,
+        "violation": 0.0,
+        "conditions": {
+          "nominal": {
+            "J_ratio": 1.3564102478486586,
+            "transmissions": 306.0416666666667
+          },
+          "pulses": {
+            "J_ratio": 1.1165321914497983,
+            "transmissions": 358.9583333333333
+          },
+          "recovery": {
+            "J_ratio": 0.8554309442205011,
+            "transmissions": 366.875
+          }
+        }
+      },
+      "500": {
+        "policy": {
+          "kind": "B",
+          "boundaries": [
+            0.02793916635884976,
+            0.2982823986033003,
+            0.8140170873316154
+          ],
+          "hysteresis": [
+            0.23670301069505517,
+            0.5392895591445268,
+            0.4709565989673138
+          ],
+          "dwell": 10,
+          "feature": "amplitude_recent"
+        },
+        "trials": 24,
+        "mean_J_ratio": 0.9384736670081942,
+        "mean_transmissions": 494.5555555555556,
+        "failures": 0,
+        "feasible": true,
+        "budget": 500.0,
+        "violation": 0.0,
+        "conditions": {
+          "nominal": {
+            "J_ratio": 1.0963280512736122,
+            "transmissions": 447.75
+          },
+          "pulses": {
+            "J_ratio": 0.906909366055019,
+            "transmissions": 529.0833333333334
+          },
+          "recovery": {
+            "J_ratio": 0.8121835836959516,
+            "transmissions": 506.8333333333333
+          }
+        }
+      }
+    },
+    "stage_cost": {
+      "350": {
+        "policy": {
+          "kind": "B",
+          "boundaries": [
+            0.2673511926154687,
+            0.3254782345499269,
+            2.3621492794923995
+          ],
+          "hysteresis": [
+            0.16877082269638777,
+            0.31211562639499,
+            0.465642163855955
+          ],
+          "dwell": 0,
+          "feature": "stage_cost"
+        },
+        "trials": 24,
+        "mean_J_ratio": 1.07026199337899,
+        "mean_transmissions": 342.40277777777777,
+        "failures": 0,
+        "feasible": true,
+        "budget": 350.0,
+        "violation": 0.0,
+        "conditions": {
+          "nominal": {
+            "J_ratio": 1.35436569158249,
+            "transmissions": 305.1666666666667
+          },
+          "pulses": {
+            "J_ratio": 1.0303547629552359,
+            "transmissions": 351.5833333333333
+          },
+          "recovery": {
+            "J_ratio": 0.8260655255992445,
+            "transmissions": 370.4583333333333
+          }
+        }
+      },
+      "500": {
+        "policy": {
+          "kind": "B",
+          "boundaries": [
+            0.0011988225143515856,
+            0.14259851427593304,
+            0.15852783148964822
+          ],
+          "hysteresis": [
+            0.10236771097406738,
+            0.7840194631367922,
+            0.18503464660607272
+          ],
+          "dwell": 10,
+          "feature": "stage_cost"
+        },
+        "trials": 24,
+        "mean_J_ratio": 0.913067848885547,
+        "mean_transmissions": 484.27777777777777,
+        "failures": 0,
+        "feasible": true,
+        "budget": 500.0,
+        "violation": 0.0,
+        "conditions": {
+          "nominal": {
+            "J_ratio": 1.1278177402295386,
+            "transmissions": 414.2083333333333
+          },
+          "pulses": {
+            "J_ratio": 0.8250941157621837,
+            "transmissions": 543.5
+          },
+          "recovery": {
+            "J_ratio": 0.7862916906649188,
+            "transmissions": 495.125
+          }
+        }
+      }
+    },
+    "amplitude_cost": {
+      "350": {
+        "policy": {
+          "kind": "B",
+          "boundaries": [
+            0.5263355398129872,
+            0.7935158499809244,
+            1.0251573006230603
+          ],
+          "hysteresis": [
+            0.2250840787775814,
+            0.486001710342541,
+            0.020444971648976296
+          ],
+          "dwell": 0,
+          "feature": "amplitude_cost",
+          "weight": 0.25
+        },
+        "trials": 24,
+        "mean_J_ratio": 1.0632462836873948,
+        "mean_transmissions": 348.3333333333333,
+        "failures": 0,
+        "feasible": true,
+        "budget": 350.0,
+        "violation": 0.0,
+        "conditions": {
+          "nominal": {
+            "J_ratio": 1.3405766033115936,
+            "transmissions": 305.0
+          },
+          "pulses": {
+            "J_ratio": 1.0264996856490687,
+            "transmissions": 368.125
+          },
+          "recovery": {
+            "J_ratio": 0.8226625621015218,
+            "transmissions": 371.875
+          }
+        }
+      },
+      "500": {
+        "policy": {
+          "kind": "B",
+          "boundaries": [
+            0.00021126944170063357,
+            0.16159282165311653,
+            0.7029457428867202
+          ],
+          "hysteresis": [
+            0.5035746364388615,
+            0.05186785091646007,
+            0.11667779651470467
+          ],
+          "dwell": 0,
+          "feature": "amplitude_cost",
+          "weight": 0.5
+        },
+        "trials": 24,
+        "mean_J_ratio": 0.9202862997251139,
+        "mean_transmissions": 496.8055555555556,
+        "failures": 0,
+        "feasible": true,
+        "budget": 500.0,
+        "violation": 0.0,
+        "conditions": {
+          "nominal": {
+            "J_ratio": 1.0815087388443891,
+            "transmissions": 455.75
+          },
+          "pulses": {
+            "J_ratio": 0.8836022073386534,
+            "transmissions": 523.9583333333334
+          },
+          "recovery": {
+            "J_ratio": 0.7957479529922992,
+            "transmissions": 510.7083333333333
+          }
+        }
+      }
+    },
+    "innovation_activity": {
+      "350": {
+        "policy": {
+          "kind": "C_activity",
+          "boundaries": [
+            1.9002122151115037,
+            1.9614903467997424,
+            2.2217777159745817
+          ],
+          "hysteresis": [
+            0.03681591614149515,
+            0.0669063630442771,
+            0.041419007675722486
+          ],
+          "dwell": 0,
+          "tau": 0.05,
+          "adaptation": 0.5
+        },
+        "trials": 24,
+        "mean_J_ratio": 1.0697358021447199,
+        "mean_transmissions": 335.3333333333333,
+        "failures": 0,
+        "feasible": true,
+        "budget": 350.0,
+        "violation": 0.0,
+        "conditions": {
+          "nominal": {
+            "J_ratio": 1.443598318568946,
+            "transmissions": 306.3333333333333
+          },
+          "pulses": {
+            "J_ratio": 0.9472533712003746,
+            "transmissions": 351.0416666666667
+          },
+          "recovery": {
+            "J_ratio": 0.8183557166648393,
+            "transmissions": 348.625
+          }
+        }
+      },
+      "500": {
+        "policy": {
+          "kind": "C_activity",
+          "boundaries": [
+            0.960869884295773,
+            1.400203502273277,
+            1.613849693793677
+          ],
+          "hysteresis": [
+            0.3857796363998205,
+            0.17861169452391523,
+            0.2873495056715223
+          ],
+          "dwell": 10,
+          "tau": 0.8,
+          "adaptation": 0.5
+        },
+        "trials": 24,
+        "mean_J_ratio": 0.9270316312476967,
+        "mean_transmissions": 479.8611111111111,
+        "failures": 0,
+        "feasible": true,
+        "budget": 500.0,
+        "violation": 0.0,
+        "conditions": {
+          "nominal": {
+            "J_ratio": 1.100626254275055,
+            "transmissions": 443.9583333333333
+          },
+          "pulses": {
+            "J_ratio": 0.889566481169994,
+            "transmissions": 497.1666666666667
+          },
+          "recovery": {
+            "J_ratio": 0.7909021582980412,
+            "transmissions": 498.4583333333333
+          }
+        }
+      }
+    },
+    "query_value": {
+      "350": {
+        "policy": {
+          "kind": "C_query",
+          "threshold": 0.0033116768521868896,
+          "tau": 0.05,
+          "adaptation": 0.1,
+          "dwell": 0,
+          "log_hysteresis": 0.0,
+          "horizon": 20
+        },
+        "trials": 24,
+        "mean_J_ratio": 1.0373767532941516,
+        "mean_transmissions": 349.22222222222223,
+        "failures": 0,
+        "feasible": true,
+        "budget": 350.0,
+        "violation": 0.0,
+        "conditions": {
+          "nominal": {
+            "J_ratio": 1.4071324001526582,
+            "transmissions": 316.9166666666667
+          },
+          "pulses": {
+            "J_ratio": 0.8934792457879465,
+            "transmissions": 380.375
+          },
+          "recovery": {
+            "J_ratio": 0.8115186139418503,
+            "transmissions": 350.375
+          }
+        }
+      },
+      "500": {
+        "policy": {
+          "kind": "C_query",
+          "threshold": 0.0019015972625039254,
+          "tau": 0.05,
+          "adaptation": 0.1,
+          "dwell": 25,
+          "log_hysteresis": 0.0,
+          "horizon": 20
+        },
+        "trials": 24,
+        "mean_J_ratio": 0.9410059471761025,
+        "mean_transmissions": 495.2916666666667,
+        "failures": 0,
+        "feasible": true,
+        "budget": 500.0,
+        "violation": 0.0,
+        "conditions": {
+          "nominal": {
+            "J_ratio": 1.118668332622683,
+            "transmissions": 473.25
+          },
+          "pulses": {
+            "J_ratio": 0.8579567808988364,
+            "transmissions": 517.5416666666666
+          },
+          "recovery": {
+            "J_ratio": 0.846392728006788,
+            "transmissions": 495.0833333333333
+          }
+        }
+      }
+    }
+  },
+  "scales": {
+    "amplitude_uniform": 0.0201026500992774,
+    "amplitude_recent": 0.019754519184481664,
+    "stage_cost": 0.8331612396068846
+  },
+  "numerical_sources": {
+    "plant.py": "516df414d229d7eaf5819b4ee43bc14d921d29427038b919b58ec0bf2bab5651",
+    "model.py": "5155a26ff482a0b9dca162c14a3adfc871fcab44e4f2dae22f168f920c991c0d",
+    "motion_features.py": "b7c7653aa577c457b11613b11ceb4412015af4d7e30743aa5d361308903004b1",
+    "features.py": "c30b705cb68e4097b9a2f4ea67ec4ab3cce539c633e49d04130c59ddd1df22d9",
+    "forecasting.py": "650812298e95d14ae9b8f6ae05f86d103c36af7867acc45948d185d664ed7757",
+    "policies.py": "f1fc4e654cd27c2f7fe3d40dd0cc259802cacc94e6953e6a6581e3d6fa36a9e1",
+    "simulation.py": "facb2c408d4882ef90901558792c7be34c5a613a49df06e963b94b6c64ed1ba8",
+    "disturbances.py": "3b32e5282ce1f5fcddfc7223471cc501f11fa5c71241c18ad5aeb8b09b77f099"
+  },
+  "frozen_utc": "2026-11-18T20:05:03.673417+00:00",
+  "tuning_conditions": [
+    "nominal",
+    "pulses",
+    "recovery"
+  ],
+  "assessment_started": false,
+  "objective": "N_reports + N_rate_instructions",
+  "budgets_transmissions": [
+    350.0,
+    500.0
+  ],
+  "decision_timing": {
+    "B": "100 Hz",
+    "C": "after acquisitions"
+  },
+  "selection_method": "Two twelve-trial leaders per feature/budget receive local refinement. Four local finalists plus confirmed incumbents receive all 24 development trials. Equal-count pooled budgets and no development failures."
+}

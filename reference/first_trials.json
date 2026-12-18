@@ -1,0 +1,197 @@
+[
+  {
+    "label": "stage_cost_500",
+    "condition": "nominal",
+    "outcome": "completed",
+    "forcing_sha256": "0b2317d3b0178fa9ce32d1cef58789e2e8202464a28683832574ba8a0cfa5afa",
+    "seed": [
+      1910886412,
+      827173938,
+      1485532498,
+      2402728047
+    ],
+    "control_cost": 0.6865556201124328,
+    "measurement_attempts": 420,
+    "rate_instructions": 7
+  },
+  {
+    "label": "fixed_25",
+    "condition": "nominal",
+    "outcome": "completed",
+    "forcing_sha256": "0b2317d3b0178fa9ce32d1cef58789e2e8202464a28683832574ba8a0cfa5afa",
+    "seed": [
+      1910886412,
+      827173938,
+      1485532498,
+      2402728047
+    ],
+    "control_cost": 0.6388793614359114,
+    "measurement_attempts": 500,
+    "rate_instructions": 0
+  },
+  {
+    "label": "amplitude_uniform_350",
+    "condition": "pulses",
+    "outcome": "completed",
+    "forcing_sha256": "ceba8fab20e7dd3f900da0540343f52f7f6be43d0a5340a87ec7a0f991c4cf15",
+    "seed": [
+      1910886412,
+      827173938,
+      1485532498,
+      2402728047
+    ],
+    "control_cost": 5.0622796892216115,
+    "measurement_attempts": 348,
+    "rate_instructions": 12
+  },
+  {
+    "label": "amplitude_recent_350",
+    "condition": "pulses",
+    "outcome": "completed",
+    "forcing_sha256": "ceba8fab20e7dd3f900da0540343f52f7f6be43d0a5340a87ec7a0f991c4cf15",
+    "seed": [
+      1910886412,
+      827173938,
+      1485532498,
+      2402728047
+    ],
+    "control_cost": 5.007498416982017,
+    "measurement_attempts": 342,
+    "rate_instructions": 10
+  },
+  {
+    "label": "stage_cost_350",
+    "condition": "pulses",
+    "outcome": "completed",
+    "forcing_sha256": "ceba8fab20e7dd3f900da0540343f52f7f6be43d0a5340a87ec7a0f991c4cf15",
+    "seed": [
+      1910886412,
+      827173938,
+      1485532498,
+      2402728047
+    ],
+    "control_cost": 5.652194871486439,
+    "measurement_attempts": 360,
+    "rate_instructions": 4
+  },
+  {
+    "label": "stage_cost_500",
+    "condition": "pulses",
+    "outcome": "completed",
+    "forcing_sha256": "ceba8fab20e7dd3f900da0540343f52f7f6be43d0a5340a87ec7a0f991c4cf15",
+    "seed": [
+      1910886412,
+      827173938,
+      1485532498,
+      2402728047
+    ],
+    "control_cost": 4.037055656897835,
+    "measurement_attempts": 500,
+    "rate_instructions": 8
+  },
+  {
+    "label": "amplitude_cost_350",
+    "condition": "pulses",
+    "outcome": "completed",
+    "forcing_sha256": "ceba8fab20e7dd3f900da0540343f52f7f6be43d0a5340a87ec7a0f991c4cf15",
+    "seed": [
+      1910886412,
+      827173938,
+      1485532498,
+      2402728047
+    ],
+    "control_cost": 4.51459296792195,
+    "measurement_attempts": 379,
+    "rate_instructions": 7
+  },
+  {
+    "label": "task_exceedance_350",
+    "condition": "pulses",
+    "outcome": "completed",
+    "forcing_sha256": "ceba8fab20e7dd3f900da0540343f52f7f6be43d0a5340a87ec7a0f991c4cf15",
+    "seed": [
+      1910886412,
+      827173938,
+      1485532498,
+      2402728047
+    ],
+    "control_cost": 5.503413856697408,
+    "measurement_attempts": 362,
+    "rate_instructions": 6
+  },
+  {
+    "label": "violation_duration_350",
+    "condition": "pulses",
+    "outcome": "completed",
+    "forcing_sha256": "ceba8fab20e7dd3f900da0540343f52f7f6be43d0a5340a87ec7a0f991c4cf15",
+    "seed": [
+      1910886412,
+      827173938,
+      1485532498,
+      2402728047
+    ],
+    "control_cost": 5.533651703360672,
+    "measurement_attempts": 335,
+    "rate_instructions": 13
+  },
+  {
+    "label": "predicted_violation_350",
+    "condition": "pulses",
+    "outcome": "completed",
+    "forcing_sha256": "ceba8fab20e7dd3f900da0540343f52f7f6be43d0a5340a87ec7a0f991c4cf15",
+    "seed": [
+      1910886412,
+      827173938,
+      1485532498,
+      2402728047
+    ],
+    "control_cost": 5.49951024807342,
+    "measurement_attempts": 354,
+    "rate_instructions": 9
+  },
+  {
+    "label": "fixed_25",
+    "condition": "pulses",
+    "outcome": "completed",
+    "forcing_sha256": "ceba8fab20e7dd3f900da0540343f52f7f6be43d0a5340a87ec7a0f991c4cf15",
+    "seed": [
+      1910886412,
+      827173938,
+      1485532498,
+      2402728047
+    ],
+    "control_cost": 5.5353154250347085,
+    "measurement_attempts": 500,
+    "rate_instructions": 0
+  },
+  {
+    "label": "stage_cost_500",
+    "condition": "recovery",
+    "outcome": "completed",
+    "forcing_sha256": "68af73bc66a007b3314edb8fd37453f505edaa91be31c094d4ca6dcd2e0797e9",
+    "seed": [
+      1910886412,
+      827173938,
+      1485532498,
+      2402728047
+    ],
+    "control_cost": 6.203515853034807,
+    "measurement_attempts": 488,
+    "rate_instructions": 10
+  },
+  {
+    "label": "fixed_25",
+    "condition": "recovery",
+    "outcome": "completed",
+    "forcing_sha256": "68af73bc66a007b3314edb8fd37453f505edaa91be31c094d4ca6dcd2e0797e9",
+    "seed": [
+      1910886412,
+      827173938,
+      1485532498,
+      2402728047
+    ],
+    "control_cost": 7.71420319880758,
+    "measurement_attempts": 500,
+    "rate_instructions": 0
+  }
+]
